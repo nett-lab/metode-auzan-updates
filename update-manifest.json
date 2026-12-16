@@ -1,0 +1,14 @@
+{
+  "latestVersionCode": 2,
+  "latestVersionName": "1.1.0",
+  "minRequiredVersionCode": 1,
+  "updateMode": "FLEXIBLE",
+  "title": "Pembaruan Metode Auzan v1.1.0",
+  "releaseNotes": [
+    "Pengingat harian otomatis apabila belum nderes kitab atau latihan",
+    "Ikon aplikasi resmi Metode Auzan untuk installer dan pemindai keamanan",
+    "Dukungan pembaruan aplikasi otomatis (Flexible dan Immediate Update)"
+  ],
+  "apkUrl": "https://github.com/nett-lab/metode-auzan-updates/releases/download/v1.1.0/metode-auzan-v1.1.0.apk",
+  "sha256": "8276f505d7091790f1e54399edeee557200692eaeebfc1fdadafe7d6088d4c13"
+}
