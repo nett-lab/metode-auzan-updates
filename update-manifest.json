@@ -1,14 +1,14 @@
 {
   "latestVersionCode": 3,
   "latestVersionName": "1.2.0",
-  "minRequiredVersionCode": 1,
+  "minRequiredVersionCode": 2,
   "updateMode": "IMMEDIATE",
   "title": "Pembaruan Metode Auzan v1.2.0",
   "releaseNotes": [
-    "Aktivasi aplikasi via Supabase",
-    "Perbaikan pada sistem notifikasi",
-    "Penambahan fitur keamanan"
+    "Sistem login, registrasi akun, dan aktivasi resmi menggunakan kode dari admin",
+    "Tampilan layar autentikasi lebih bersih tanpa menu konfigurasi internal",
+    "Perbaikan kestabilan pembaruan otomatis dan keamanan aplikasi"
   ],
   "apkUrl": "https://github.com/nett-lab/metode-auzan-updates/releases/download/v1.2.0/metode-auzan-v1.2.0.apk",
-  "sha256": "f1161f449da3821baeafafe9efa91039bfe775311cff5b977f68d0c5cf1204c6"
+  "sha256": "4bbab2790cef50344eb0ed739f7003e868b18c887d7f6f2627434817339b9f2c"
 }
