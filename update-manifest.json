@@ -1,14 +1,14 @@
 {
-  "latestVersionCode": 4,
-  "latestVersionName": "1.3.0",
-  "minRequiredVersionCode": 3,
+  "latestVersionCode": 5,
+  "latestVersionName": "1.4.0",
+  "minRequiredVersionCode": 4,
   "updateMode": "IMMEDIATE",
-  "title": "Pembaruan Metode Auzan v1.3.0",
+  "title": "Pembaruan Metode Auzan v1.4.0",
   "releaseNotes": [
-    "Halaman Pengaturan Profil: ubah nama lengkap, alamat email, dan kata sandi dengan verifikasi keamanan",
-    "Fitur Hapus Akun permanen dengan konfirmasi kata sandi",
-    "Peningkatan mesin pembaruan otomatis berbasis OkHttp dengan anti-cache dan pengecekan ulang saat kembali ke aplikasi"
+    "Keamanan ketat 1 perangkat aktif per akun dan kode aktivasi",
+    "Auto-logout otomatis bila akun dihapus atau dipindahkan ke perangkat lain",
+    "Tombol pesan WhatsApp Admin (0896 5757 2041) langsung di halaman Aktivasi Akun"
   ],
-  "apkUrl": "https://github.com/nett-lab/metode-auzan-updates/releases/download/v1.3.0/metode-auzan-v1.3.0.apk",
-  "sha256": "1d0e1a18471599c2cae2f0c5bfb06d41354d7fec970e3ff42e4e872c9b46ef58"
+  "apkUrl": "https://github.com/nett-lab/metode-auzan-updates/releases/download/v1.4.0/metode-auzan-v1.4.0.apk",
+  "sha256": "045cb1635a7db5055d1462b78c4d3503fab72710f5618217b385a854094f3e60"
 }
