@@ -1,14 +1,14 @@
 {
-  "latestVersionCode": 3,
-  "latestVersionName": "1.2.0",
-  "minRequiredVersionCode": 2,
-  "updateMode": "IMMEDIATE",
-  "title": "Pembaruan Metode Auzan v1.2.0",
+  "latestVersionCode": 4,
+  "latestVersionName": "1.3.0",
+  "minRequiredVersionCode": 3,
+  "updateMode": "FLEXIBLE",
+  "title": "Pembaruan Metode Auzan v1.3.0",
   "releaseNotes": [
-    "Sistem login, registrasi akun, dan aktivasi resmi menggunakan kode dari admin",
-    "Tampilan layar autentikasi lebih bersih tanpa menu konfigurasi internal",
-    "Perbaikan kestabilan pembaruan otomatis dan keamanan aplikasi"
+    "Halaman Pengaturan Profil: ubah nama lengkap, alamat email, dan kata sandi dengan verifikasi keamanan",
+    "Fitur Hapus Akun permanen dengan konfirmasi kata sandi",
+    "Peningkatan mesin pembaruan otomatis berbasis OkHttp dengan anti-cache dan pengecekan ulang saat kembali ke aplikasi"
   ],
-  "apkUrl": "https://github.com/nett-lab/metode-auzan-updates/releases/download/v1.2.0/metode-auzan-v1.2.0.apk",
-  "sha256": "4bbab2790cef50344eb0ed739f7003e868b18c887d7f6f2627434817339b9f2c"
+  "apkUrl": "https://github.com/nett-lab/metode-auzan-updates/releases/download/v1.3.0/metode-auzan-v1.3.0.apk",
+  "sha256": "1d0e1a18471599c2cae2f0c5bfb06d41354d7fec970e3ff42e4e872c9b46ef58"
 }
