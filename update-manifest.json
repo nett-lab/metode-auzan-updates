@@ -2,7 +2,7 @@
   "latestVersionCode": 4,
   "latestVersionName": "1.3.0",
   "minRequiredVersionCode": 3,
-  "updateMode": "FLEXIBLE",
+  "updateMode": "IMMEDIATE",
   "title": "Pembaruan Metode Auzan v1.3.0",
   "releaseNotes": [
     "Halaman Pengaturan Profil: ubah nama lengkap, alamat email, dan kata sandi dengan verifikasi keamanan",
