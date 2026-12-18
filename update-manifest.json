@@ -1,14 +1,14 @@
 {
-  "latestVersionCode": 6,
-  "latestVersionName": "1.5.0",
-  "minRequiredVersionCode": 5,
-  "updateMode": "FLEXIBLE",
-  "title": "Pembaruan Metode Auzan v1.5.0",
+  "latestVersionCode": 7,
+  "latestVersionName": "1.6.0",
+  "minRequiredVersionCode": 6,
+  "updateMode": "IMMEDIATE",
+  "title": "Pembaruan Metode Auzan v1.6.0",
   "releaseNotes": [
-    "Perbaikan soal pencocokan wazan yang sama (seperti أَفْعَلَ untuk أَفْضَلَ dan أَحْسَنَ) serta pengulangan soal yang sempat keliru",
-    "Pengacakan otomatis urutan soal, papan lingkari wazan, bank huruf, dan pilihan jawaban di setiap sesi",
-    "Sinkronisasi progres latihan ke server admin serta penyempurnaan tampilan layar kecil dan Daftar Isi (bagian Penutup & tanpa label Bab)"
+    "Perapian seluruh isi materi kitab (judul tidak lagi berulang di bawah garis pemisah dan paragraf tidak tergabung dengan subjudul)",
+    "Efek suara penyemangat bergaya Duolingo saat latihan (benar, combo streak, selesai) serta tombol Selesai Nderes di halaman kitab",
+    "Tampilan Beranda lebih proporsional dengan ikon Pengaturan, popup hasil pemeriksaan update otomatis, label kata sandi 1 baris, dan proteksi keamanan anti-skrip serta khusus email resmi"
   ],
-  "apkUrl": "https://github.com/nett-lab/metode-auzan-updates/releases/download/v1.5.0/metode-auzan-v1.5.0.apk",
-  "sha256": "75ae6622a806feeca06ae3c8f16578ccdb37ce1efd377f198f79d02533cc18bf"
+  "apkUrl": "https://github.com/nett-lab/metode-auzan-updates/releases/download/v1.6.0/metode-auzan-v1.6.0.apk",
+  "sha256": "9cb8f2bb9acafb05a630f0a77aa3fe558d339c68b50ab5d3e8a7789db6f41286"
 }
