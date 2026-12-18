@@ -1,14 +1,14 @@
 {
-  "latestVersionCode": 5,
-  "latestVersionName": "1.4.0",
-  "minRequiredVersionCode": 4,
-  "updateMode": "IMMEDIATE",
-  "title": "Pembaruan Metode Auzan v1.4.0",
+  "latestVersionCode": 6,
+  "latestVersionName": "1.5.0",
+  "minRequiredVersionCode": 5,
+  "updateMode": "FLEXIBLE",
+  "title": "Pembaruan Metode Auzan v1.5.0",
   "releaseNotes": [
-    "Keamanan ketat 1 perangkat aktif per akun dan kode aktivasi",
-    "Auto-logout otomatis bila akun dihapus atau dipindahkan ke perangkat lain",
-    "Tombol pesan WhatsApp Admin (0896 5757 2041) langsung di halaman Aktivasi Akun"
+    "Perbaikan soal pencocokan wazan yang sama (seperti أَفْعَلَ untuk أَفْضَلَ dan أَحْسَنَ) serta pengulangan soal yang sempat keliru",
+    "Pengacakan otomatis urutan soal, papan lingkari wazan, bank huruf, dan pilihan jawaban di setiap sesi",
+    "Sinkronisasi progres latihan ke server admin serta penyempurnaan tampilan layar kecil dan Daftar Isi (bagian Penutup & tanpa label Bab)"
   ],
-  "apkUrl": "https://github.com/nett-lab/metode-auzan-updates/releases/download/v1.4.0/metode-auzan-v1.4.0.apk",
-  "sha256": "045cb1635a7db5055d1462b78c4d3503fab72710f5618217b385a854094f3e60"
+  "apkUrl": "https://github.com/nett-lab/metode-auzan-updates/releases/download/v1.5.0/metode-auzan-v1.5.0.apk",
+  "sha256": "75ae6622a806feeca06ae3c8f16578ccdb37ce1efd377f198f79d02533cc18bf"
 }
